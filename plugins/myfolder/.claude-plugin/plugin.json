@@ -1,7 +1,7 @@
 {
   "name": "wips-patent-my-folder",
   "displayName": "WIPS Patent My Folder",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Bring your saved WINTELIPS MyFolder patents into AI.",
   "author": {
     "name": "WIPS",
@@ -17,7 +17,7 @@
     "legal"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "documentationUrl": "https://mcphelp.wipsclip.co.kr/",
+  "documentationUrl": "https://mcphelp.wipsclip.co.kr/?guide=claude&product=myfolder#myfolder-address",
   "supportUrl": "https://mcphelp.wipsclip.co.kr/#help",
   "privacyPolicyUrl": "https://www.wintelips.com/service/cts/privacyPolicy.wips",
   "termsOfServiceUrl": "https://www.wintelips.com/service/cts/userAgreement.wips"

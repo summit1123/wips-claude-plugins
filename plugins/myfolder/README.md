@@ -8,4 +8,6 @@ Access is read-only and limited to your own folders. Folders are never created, 
 
 ## Connection
 
-Enter your MyFolder MCP key and WINTELIPS credentials on the WIPS sign-in page. The plugin retrieves folder names and counts from `myfoldermcp.wipsclip.co.kr`. To list saved patent numbers, it sends the selected folder name and page settings to that server.
+[WIPS Co., Ltd.](https://www.wipscorp.com/news-view?id=265) operates the MyFolder service for WINTELIPS users. The plugin connects to WIPS through the WIPSCLIP domain. Step 2 of the [WIPS setup guide for Claude (Korean)](https://mcphelp.wipsclip.co.kr/?guide=claude&product=myfolder#myfolder-address) lists the server address `https://myfoldermcp.wipsclip.co.kr/mcp`.
+
+Enter your MyFolder MCP key and WINTELIPS credentials on the WIPS sign-in page. The plugin retrieves folder names and patent counts. To list saved patent numbers, it sends the selected folder name and page settings to the same server.
