@@ -1,0 +1,40 @@
+{
+  "name": "wips-patents",
+  "owner": {
+    "name": "WIPS",
+    "url": "https://www.wipscorp.com/"
+  },
+  "metadata": {
+    "description": "Patent research with WIPS and saved patent collections from WINTELIPS MyFolder."
+  },
+  "plugins": [
+    {
+      "name": "wips-patent-search",
+      "source": "./plugins/wipsclip",
+      "displayName": "WIPS Patent Search",
+      "description": "Search and analyze patents with trusted data from WIPS.",
+      "category": "Data and Analytics",
+      "keywords": [
+        "patents",
+        "prior-art",
+        "patent-search",
+        "legal",
+        "wintelips"
+      ]
+    },
+    {
+      "name": "wips-patent-my-folder",
+      "source": "./plugins/myfolder",
+      "displayName": "WIPS Patent My Folder",
+      "description": "Bring your saved WINTELIPS MyFolder patents into AI.",
+      "category": "Data and Analytics",
+      "keywords": [
+        "patents",
+        "wintelips",
+        "myfolder",
+        "patent-portfolio",
+        "legal"
+      ]
+    }
+  ]
+}

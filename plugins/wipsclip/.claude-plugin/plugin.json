@@ -1,0 +1,24 @@
+{
+  "name": "wips-patent-search",
+  "displayName": "WIPS Patent Search",
+  "version": "1.0.0",
+  "description": "Search and analyze patents with trusted data from WIPS.",
+  "author": {
+    "name": "WIPS",
+    "url": "https://www.wipscorp.com/"
+  },
+  "homepage": "https://mcphelp.wipsclip.co.kr/",
+  "license": "Proprietary",
+  "keywords": [
+    "patents",
+    "prior-art",
+    "patent-search",
+    "legal",
+    "wintelips"
+  ],
+  "icon": "./assets/wips-logo.png",
+  "documentationUrl": "https://mcphelp.wipsclip.co.kr/",
+  "supportUrl": "https://mcphelp.wipsclip.co.kr/#help",
+  "privacyPolicyUrl": "https://www.wipsclip.co.kr/service/policy/list.wips?policyType=P",
+  "termsOfServiceUrl": "https://www.wipsclip.co.kr/service/policy/list.wips"
+}

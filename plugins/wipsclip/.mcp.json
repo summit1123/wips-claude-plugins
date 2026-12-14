@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "wipsclip": {
+      "type": "http",
+      "url": "https://mcp.wipsclip.co.kr/mcp"
+    }
+  }
+}
