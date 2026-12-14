@@ -16,7 +16,7 @@
     "patent-portfolio",
     "legal"
   ],
-  "icon": "./assets/wips-logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://mcphelp.wipsclip.co.kr/",
   "supportUrl": "https://mcphelp.wipsclip.co.kr/#help",
   "privacyPolicyUrl": "https://www.wintelips.com/service/cts/privacyPolicy.wips",

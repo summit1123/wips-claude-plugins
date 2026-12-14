@@ -25,7 +25,7 @@
 | 제품명, 한 줄 소개, 버전, 정책 링크 | `.claude-plugin/plugin.json` |
 | 상세 소개와 연결 안내 | `README.md` |
 | 서버 주소 | `.mcp.json` |
-| 로고 | `assets/wips-logo.png` |
+| 로고 | `.claude-plugin/icon.png` |
 
 자체 마켓플레이스의 제품 목록은 [marketplace.json](.claude-plugin/marketplace.json)에서 관리합니다. 제품명과 한 줄 소개를 바꾸면 목록에도 같은 문구를 반영합니다.
 

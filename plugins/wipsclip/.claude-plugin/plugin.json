@@ -16,7 +16,7 @@
     "legal",
     "wintelips"
   ],
-  "icon": "./assets/wips-logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://mcphelp.wipsclip.co.kr/",
   "supportUrl": "https://mcphelp.wipsclip.co.kr/#help",
   "privacyPolicyUrl": "https://www.wipsclip.co.kr/service/policy/list.wips?policyType=P",
